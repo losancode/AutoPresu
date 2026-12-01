@@ -1,10 +1,23 @@
+
 # AutoPresu
+
+<p align="center">
+  <img src="images/logo.png" alt="Logotipo de AutoPresu" width="200">
+</p>
 
 > [Eslogan o frase que describa la aplicación]
 
 ## 📱 Sobre la aplicación
 
-[Explica qué es PrediZone y para qué sirve.]
+[Explica qué es AutoPresu y para qué sirve.]
+
+## 📸 Capturas de pantalla
+
+<p align="center">
+  <img src="images/logo.png" width="250" alt="Captura 1">
+  <img src="images/logo.png" width="250" alt="Captura 2">
+  <img src="images/logo.png" width="250" alt="Captura 3">
+</p>
 
 ## 🎯 Objetivo
 
@@ -45,4 +58,3 @@
 ---
 
 Desarrollado por **[LoSanCode](https://github.com/losancode)**.
-
